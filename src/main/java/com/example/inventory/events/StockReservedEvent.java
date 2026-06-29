@@ -11,16 +11,16 @@ public class StockReservedEvent {
     private final String storeId;
     private final String sku;
     private final int qtyReserved;
-    private final int remainingQty;
+    private final int rinainingQty;
     private final String orderId;
     private final Instant occurredAt;
 
     public StockReservedEvent(String storeId, String sku, int qtyReserved,
-                              int remainingQty, String orderId) {
+                              int rinainingQty, String orderId) {
         this.storeId = storeId;
         this.sku = sku;
         this.qtyReserved = qtyReserved;
-        this.remainingQty = remainingQty;
+        this.rinainingQty = rinainingQty;
         this.orderId = orderId;
         this.occurredAt = Instant.now();
     }
@@ -28,7 +28,7 @@ public class StockReservedEvent {
     public String getStoreId() { return storeId; }
     public String getSku() { return sku; }
     public int getQtyReserved() { return qtyReserved; }
-    public int getRemainingQty() { return remainingQty; }
+    public int getRinainingQty() { return rinainingQty; }
     public String getOrderId() { return orderId; }
     public Instant getOccurredAt() { return occurredAt; }
 

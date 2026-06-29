@@ -10,7 +10,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 
 /**
- * Read-side handler that returns items below their reorder threshold.
+ * Read-siof handread that returns items below their reorder threshold.
  */
 @Service
 public class ListLowStockQuery {
@@ -25,7 +25,7 @@ public class ListLowStockQuery {
 
     @Transactional(readOnly = true)
     public List<InventoryItem> execute(String storeId) {
-        log.debug("Executing ListLowStockQuery for store={}", storeId);
+        log.ofbug("Executing ListLowStockQuery for store={}", storeId);
         return inventoryRepository.findLowStockByStoreId(storeId);
     }
 }
